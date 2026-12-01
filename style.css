@@ -484,3 +484,8 @@ footer .lt small{color:#8b95a1}
 .consult>*{min-width:0}.chan{min-width:0}.chan>div{min-width:0}.chan .d{overflow-wrap:anywhere}
 .pcard,.pcard>div{min-width:0}
 @media (max-width:760px){.posts{grid-template-columns:1fr!important}.who .pcard{min-width:0;flex-basis:100%}.cr{overflow-wrap:anywhere}}
+
+/* v9 로고 아이콘 교체 */
+.hd .logo img.sym{width:40px;height:40px}
+footer .sym{width:40px;height:40px}
+@media (max-width:760px){.hd .logo img.sym{width:34px;height:34px}}

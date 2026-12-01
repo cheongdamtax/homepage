@@ -435,3 +435,13 @@ footer{background:#0e1218}
 .sc{width:176px}
 @media (max-width:760px){.hero h1{font-size:34px}.hero-ceo{width:auto;justify-self:stretch;max-width:300px}.sc{width:146px}}
 @media (max-width:760px){.hero .wrap:not(.teamwrap){grid-template-columns:1fr}}
+
+/* ===== v7 새 로고 ===== */
+.hd .logo{display:flex;align-items:center;gap:10px;flex:none}
+.hd .logo img.sym,footer .sym{width:34px;height:34px;margin:0}
+.lt{display:flex;flex-direction:column;line-height:1.05;font-size:19px;font-weight:800;letter-spacing:-0.04em;color:var(--ink);white-space:nowrap}
+.lt small{font-size:11px;font-weight:600;letter-spacing:0.02em;color:var(--muted);margin-bottom:3px}
+footer .flogo{display:flex;align-items:center;gap:10px}
+footer .lt{color:#fff}
+footer .lt small{color:#8b95a1}
+@media (max-width:760px){.hd .logo img.sym{width:30px;height:30px}.lt{font-size:16px}.lt small{font-size:10px}}

@@ -500,3 +500,63 @@ footer .sym{width:40px;height:40px}
 .post.bp h3{margin-top:0;font-size:17.5px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .post.bp .ds{font-size:14px;color:var(--sub);margin-top:8px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .hd nav a.nav-blog{color:var(--navy);font-weight:600}
+
+/* ===== v11 청담 블로그 ===== */
+.bp-banner{padding:90px 0 30px}
+.bp-banner h1{font-size:52px;font-weight:700;letter-spacing:-0.04em;line-height:1.25;margin-top:6px}
+.bp-chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:28px}
+.bp-chips button{font:inherit;font-size:15px;font-weight:600;color:#333d4b;background:var(--bg);border:0;border-radius:999px;padding:8px 16px;cursor:pointer}
+.bp-chips button.on{background:var(--ink);color:#fff}
+.cat-in{color:var(--navy);font-weight:700;margin-right:8px}
+.empty{color:var(--muted)}
+.bp-article{max-width:780px;margin:0 auto;padding:70px 24px 40px}
+.bp-back{font-size:15px;color:var(--sub);font-weight:600}
+.bp-cat{margin-top:26px;font-size:15px;font-weight:700;color:var(--navy)}
+.bp-head h1{font-size:44px;font-weight:700;letter-spacing:-0.04em;line-height:1.3;margin-top:8px}
+.bp-lead{font-size:19px;color:var(--sub);line-height:1.7;margin-top:18px}
+.bp-meta{display:flex;align-items:center;gap:12px;margin-top:26px;padding-bottom:30px;border-bottom:1px solid var(--line)}
+.bp-meta img{width:42px;height:42px;border-radius:10px}
+.bp-meta b{display:block;font-size:15px}
+.bp-meta span{font-size:14px;color:var(--muted)}
+.bp-cover{margin-top:34px;border-radius:24px;overflow:hidden;background:var(--bg)}
+.bp-cover img{width:100%}
+.bp-body{margin-top:40px;font-size:17.5px;line-height:1.85;color:#333d4b}
+.bp-body h2{font-size:28px;font-weight:700;letter-spacing:-0.03em;line-height:1.4;color:var(--ink);margin:64px 0 16px;scroll-margin-top:90px}
+.bp-body h3{font-size:21px;font-weight:700;letter-spacing:-0.02em;color:var(--ink);margin:34px 0 10px}
+.bp-body p{margin:0 0 16px}
+.bp-body ul{padding-left:20px;margin:0 0 16px}.bp-body li{margin-bottom:10px}
+.bp-body a{color:var(--navy);text-decoration:underline;text-underline-offset:3px}
+.bp-body b{color:var(--ink)}
+.bp-toc{background:var(--bg);border-radius:20px;padding:24px 28px}
+.bp-toc p{font-weight:700;color:var(--ink);margin:0 0 8px}
+.bp-toc ol{margin:0;padding-left:20px;font-size:16px;line-height:1.9}
+.bp-toc a{color:#333d4b;text-decoration:none}.bp-toc a:hover{color:var(--navy)}
+.bp-table{overflow-x:auto;margin:20px 0 10px}
+.bp-table table{width:100%;border-collapse:collapse;font-size:15.5px;line-height:1.6}
+.bp-table th,.bp-table td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.bp-table thead th{background:var(--bg);color:var(--ink);font-weight:700}
+.bp-table tbody th{width:130px;color:var(--ink);font-weight:700;white-space:nowrap}
+.bp-table td:first-child{white-space:nowrap;font-weight:600;color:var(--ink)}
+.bp-table tbody th + td{font-weight:400;white-space:normal;color:#333d4b}
+.bp-cards{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:22px 0}
+.bp-cards div{background:var(--bg);border-radius:18px;padding:20px 22px}
+.bp-cards b{display:block;font-size:17px;color:var(--ink);margin-bottom:6px}
+.bp-cards p{font-size:15px;line-height:1.65;margin:0;color:var(--sub)}
+.cases2 span{display:inline-block;font-size:13px;font-weight:700;color:var(--navy);background:var(--bg-blue);border-radius:8px;padding:2px 9px;margin-bottom:10px}
+.cases2 b{font-size:22px}
+.bp-note{font-size:13.5px;color:var(--muted)}
+.bp-cta{display:flex;align-items:center;justify-content:space-between;gap:20px;background:var(--ink);color:#fff;border-radius:24px;padding:30px 34px;margin-top:50px}
+.bp-cta b{display:block;font-size:21px;color:#fff;letter-spacing:-0.02em}
+.bp-cta p{margin:4px 0 0;color:#b0b8c1;font-size:15px}
+.bp-cta .btn{flex:none;text-decoration:none}
+.bp-cta-sec{padding:70px 0}
+.bp-more{padding:60px 0 90px;background:var(--bg)}
+.bp-more .post.bp{background:#fff}
+@media (max-width:760px){
+  .bp-banner{padding:50px 0 16px}.bp-banner h1{font-size:34px}
+  .bp-article{padding-top:40px}.bp-head h1{font-size:30px}.bp-lead{font-size:16.5px}
+  .bp-body{font-size:16.5px}.bp-body h2{font-size:23px;margin-top:48px}.bp-body h3{font-size:19px}
+  .bp-cards{grid-template-columns:1fr}
+  .bp-cta{flex-direction:column;align-items:flex-start;padding:24px}
+  .bp-table td:first-child{white-space:normal}
+}

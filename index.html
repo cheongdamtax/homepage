@@ -18,7 +18,7 @@
 <meta name="twitter:image" content="https://cheongdamtax.com/assets/og-image.png?v=2">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=2">
 <link rel="icon" href="assets/favicon.png?v=2" type="image/png">
-<link rel="stylesheet" href="style.css?v=10">
+<link rel="stylesheet" href="style.css?v=11">
 </head>
 <body class="final">
 
@@ -29,9 +29,8 @@
       <a href="about.html">회사 소개</a>
       <a href="services.html">업무 분야</a>
       <a href="about.html#people">구성원</a>
-      <a href="#insight">세무 정보</a>
       <a href="#location">오시는 길</a>
-      <a class="nav-blog" href="https://blog.cheongdam.group/" target="_blank" rel="noopener">블로그 &#8599;</a>
+      <a href="blog/">블로그</a>
     </nav>
     <div class="btns">
       <a class="btn line" href="tel:0221353148">02-2135-3148</a>
@@ -183,8 +182,8 @@
 <section id="insight">
   <div class="wrap">
     <div class="sec-head">
-      <div><p class="eyebrow">세무 정보</p><h2 class="h2">청담 블로그, 택스로그</h2><p class="lead">청담 세무사들이 직접 정리한 세무 정보입니다. 새 글이 올라오면 이곳에 자동으로 보여요.</p></div>
-      <a class="btn line" href="https://blog.cheongdam.group/" target="_blank" rel="noopener">블로그 전체 보기 &rarr;</a>
+      <div><p class="eyebrow">세무 정보</p><h2 class="h2">청담 블로그</h2><p class="lead">청담 세무사들이 직접 정리한 세무 정보입니다. 새 글이 올라오면 이곳에 자동으로 보여요.</p></div>
+      <a class="btn line" href="blog/">블로그 전체 보기 &rarr;</a>
     </div>
     <div class="posts" id="blogPosts">
       <a class="post bp" href="https://blog.cheongdam.group/gangnam-tax-accountant-career-check" target="_blank" rel="noopener"><div class="thumb"><img src="https://image.inblog.dev?url=https%3A%2F%2Fsource.inblog.dev%2Ffeatured_image%2Fe0fc93b6-5376-463c-a0f2-01a578238333%2Feea13c63-dd26-445c-ad5f-36ef6a46ea90" alt="" loading="lazy"></div><div class="pb"><p class="dt">2026. 11. 25</p><h3>강남 세무사, 세무조사 대응을 맡길 때 어떤 경력을 확인해야 할까?</h3><p class="ds">강남에서 세무조사 대응이나 상속·증여 상담을 맡길 세무사를 찾고 있다면, 경력 문구보다 실제 담당 세무사와 업무 범위를 먼저 확인해 보세요. 상담 전 체크리스트와 국세청 근무 경력을 읽는 기준을 정리해 알려 드릴게요.</p></div></a>
@@ -254,7 +253,7 @@
   <div class="wrap">
     <div class="top">
       <div class="flogo"><img class="sym" src="assets/logo-icon.png" alt=""><span class="lt"><small>세무법인</small>청담택스매니지먼트</span></div>
-      <div class="links"><a href="privacy.html">개인정보처리방침</a><a href="https://blog.cheongdam.group/" target="_blank" rel="noopener">블로그</a><a href="https://pf.kakao.com/_QIGJG" target="_blank" rel="noopener">카카오톡 채널</a></div>
+      <div class="links"><a href="privacy.html">개인정보처리방침</a><a href="blog/">블로그</a><a href="https://pf.kakao.com/_QIGJG" target="_blank" rel="noopener">카카오톡 채널</a></div>
     </div>
     <p>대표 황정길 &nbsp;|&nbsp; 사업자등록번호 423-87-03064 <br>
     서울시 강남구 테헤란로34길 21-4 코스트하우스 4~6층 (역삼동) <br>
@@ -273,11 +272,12 @@ function sendMail(e){e.preventDefault();
   var esc = function(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); };
   var fmt = function(iso){ var d = new Date(new Date(iso).getTime()+9*3600e3); return d.getUTCFullYear()+'. '+String(d.getUTCMonth()+1).padStart(2,'0')+'. '+String(d.getUTCDate()).padStart(2,'0'); };
   var render = function(data){ if (!data || !data.items || !data.items.length) return; box.innerHTML = data.items.slice(0,6).map(function(it){
-    return '<a class="post bp" href="'+esc(it.link)+'" target="_blank" rel="noopener">'+(it.image?'<div class="thumb"><img src="'+esc(it.image)+'" alt="" loading="lazy"></div>':'')+'<div class="pb"><p class="dt">'+fmt(it.date)+'</p><h3>'+esc(it.title)+'</h3><p class="ds">'+esc(it.desc)+'</p></div></a>';
+    return '<a class="post bp" href="'+esc(it.link)+'"'+(it.own?'':' target="_blank" rel="noopener"')+'>'+(it.image?'<div class="thumb"><img src="'+esc(it.image)+'" alt="" loading="lazy"></div>':'')+'<div class="pb"><p class="dt">'+fmt(it.date)+'</p><h3>'+esc(it.title)+'</h3><p class="ds">'+esc(it.desc)+'</p></div></a>';
   }).join(''); };
-  fetch('https://raw.githubusercontent.com/cheongdamtax/homepage/main/data/blog.json?t='+Date.now()).then(function(r){ if(!r.ok) throw 0; return r.json(); })
-    .catch(function(){ return fetch('data/blog.json?t='+Date.now()).then(function(r){ return r.json(); }); })
-    .then(render).catch(function(){});
+  var getNew = fetch('blog/posts.json?t='+Date.now()).then(function(r){ return r.json(); }).then(function(j){ return (j.posts||[]).map(function(p){ return {title:p.title, desc:p.desc, date:p.date, image:'blog/'+p.image, link:'blog/'+p.slug+'.html', own:true}; }); }).catch(function(){ return []; });
+  var getOld = fetch('https://raw.githubusercontent.com/cheongdamtax/homepage/main/data/blog.json?t='+Date.now()).then(function(r){ if(!r.ok) throw 0; return r.json(); })
+    .catch(function(){ return fetch('data/blog.json?t='+Date.now()).then(function(r){ return r.json(); }); }).then(function(j){ return j.items||[]; }).catch(function(){ return []; });
+  Promise.all([getNew, getOld]).then(function(res){ render({items: res[0].concat(res[1])}); });
 })();
 </script>
 </body>

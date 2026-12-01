@@ -806,7 +806,7 @@ body.menu-open .mnav .mnav-list a{transform:none;opacity:1}
 .press-grid a.post:after{content:"기사 보기 \2197";font-size:13px;font-weight:600;color:var(--sub);margin-top:2px}
 @media (max-width:1024px){.press-grid{grid-template-columns:repeat(2,1fr)}}
 .bp-sum{background:var(--bg-blue);border-radius:20px;padding:22px 24px;margin:8px 0 30px}
-.bp-sum b{display:block;font-family:var(--disp);font-size:17px;color:var(--navy);margin-bottom:8px}
+.bp-sum>b{display:block;font-family:var(--disp);font-size:17px;color:var(--navy);margin-bottom:8px}
 .bp-sum ul{margin:0;padding-left:18px}
 .bp-sum li{margin:4px 0;font-size:16px;line-height:1.65}
 .bp-check{list-style:none;padding:0!important}
@@ -815,3 +815,8 @@ body.menu-open .mnav .mnav-list a{transform:none;opacity:1}
 .bp-faq details{background:var(--bg);border-radius:16px;padding:16px 20px;margin:10px 0}
 .bp-faq summary{font-weight:700;cursor:pointer}
 .bp-faq details p{margin:10px 0 0}
+
+/* v19: 블로그 근거·안내 문구 */
+.bp-note{font-size:13.5px;color:var(--muted);line-height:1.65;margin-top:14px}
+.bp-body h3{font-size:19px;font-weight:700;margin:26px 0 8px;letter-spacing:-0.02em}
+.bp-sum li b{color:var(--navy)}

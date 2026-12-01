@@ -489,3 +489,14 @@ footer .lt small{color:#8b95a1}
 .hd .logo img.sym{width:40px;height:40px}
 footer .sym{width:40px;height:40px}
 @media (max-width:760px){.hd .logo img.sym{width:34px;height:34px}}
+
+/* v10 블로그 연동 */
+.post.bp{padding:0;overflow:hidden;background:#fff;border:1px solid var(--line)}
+.post.bp:hover{background:#fff;border-color:#c9d3df;box-shadow:0 8px 24px rgba(0,0,0,.06)}
+.post.bp .thumb{aspect-ratio:16/9;background:var(--bg);overflow:hidden}
+.post.bp .thumb img{width:100%;height:100%;object-fit:cover}
+.post.bp .pb{padding:20px 22px 24px;display:flex;flex-direction:column;flex:1}
+.post.bp .dt{margin:0 0 6px;order:-1}
+.post.bp h3{margin-top:0;font-size:17.5px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.post.bp .ds{font-size:14px;color:var(--sub);margin-top:8px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.hd nav a.nav-blog{color:var(--navy);font-weight:600}

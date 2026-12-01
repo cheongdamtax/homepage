@@ -760,3 +760,38 @@ img[src*="ceo-hwang-p"]{object-position:center 12%}
 .bp-grid2 .bp-fig{margin:0}
 .bp-grid2 .bp-fig img{height:100%;max-height:420px;object-fit:cover}
 @media (max-width:760px){.bp-grid2{grid-template-columns:1fr}.bp-grid2 .bp-fig img{max-height:none}}
+
+/* v17: 전체 메뉴 새 디자인(아래로 내려오는 패널, 설명 달린 목록 + 상담 카드) */
+.mnav{inset:72px 0 auto 0;background:#fff;border-radius:0 0 28px 28px;box-shadow:0 30px 70px rgba(11,18,32,.16);transform:translateY(-14px);transition:opacity .28s,transform .28s,visibility .28s;max-height:calc(100vh - 72px);overflow:auto}
+body.menu-open .mnav{transform:none}
+body.menu-open:after{content:"";position:fixed;inset:72px 0 0 0;background:rgba(11,18,32,.38);backdrop-filter:blur(2px);z-index:44}
+.mnav .mnav-in{display:grid;grid-template-columns:1fr 340px;gap:28px;padding-top:26px;padding-bottom:30px}
+.mnav .mnav-list{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:0;flex-direction:initial}
+.mnav .mnav-list a{display:grid;grid-template-columns:1fr auto;grid-template-rows:auto auto;column-gap:12px;row-gap:3px;align-content:center;align-items:center;padding:18px 20px;border-radius:18px;font-family:inherit;font-size:inherit;font-weight:inherit;letter-spacing:normal;color:var(--ink);transform:translateY(8px);opacity:0;transition:background .2s,transform .4s,opacity .4s}
+body.menu-open .mnav .mnav-list a{transform:none;opacity:1}
+.mnav .mnav-list a b{font-family:var(--disp);font-size:20px;font-weight:700;letter-spacing:-0.02em;grid-column:1;grid-row:1}
+.mnav .mnav-list a span{font-size:14px;font-weight:500;color:var(--muted);width:auto;grid-column:1;grid-row:2;margin-top:2px}
+.mnav .mnav-list a i{grid-column:2;grid-row:1/3;font-style:normal;width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--bg);color:var(--sub);font-size:16px;transition:background .2s,color .2s,transform .2s}
+.mnav .mnav-list a:hover{background:var(--bg);color:var(--ink)}
+.mnav .mnav-list a:hover i{background:var(--navy);color:#fff;transform:translateX(3px)}
+.mnav-side{border-radius:22px;padding:26px;color:#fff;background:radial-gradient(320px 200px at 100% 0,rgba(0,102,255,.5),transparent 65%),#0b1220;display:flex;flex-direction:column}
+.mnav-side .k{font-size:14px;color:#9fb3cc;font-weight:600}
+.mnav-side .tel{font-family:var(--disp);font-size:32px;font-weight:800;letter-spacing:-0.02em;margin-top:4px;color:#fff}
+.mnav-side .d{font-size:14px;color:#9fb3cc;margin-top:2px}
+.mnav-side .acts{display:flex;gap:8px;margin-top:20px;flex-wrap:wrap}
+.mnav-side .acts .btn{height:44px;padding:0 16px;font-size:15px}
+.mnav-side .addr{font-size:13.5px;color:#8b95a1;margin-top:auto;padding-top:22px;line-height:1.6}
+.mnav-foot{display:none}
+@media (max-width:900px){.mnav .mnav-in{grid-template-columns:1fr}.mnav-side{order:2}}
+@media (max-width:760px){
+  .mnav{inset:62px 0 auto 0;border-radius:0 0 22px 22px;max-height:calc(100vh - 62px)}
+  body.menu-open:after{inset:62px 0 0 0}
+  .mnav .mnav-in{padding-top:12px;padding-bottom:20px;gap:14px}
+  .mnav .mnav-list{grid-template-columns:1fr;gap:0}
+  .mnav .mnav-list a{padding:14px 12px;border-radius:14px}
+  .mnav .mnav-list a b{font-size:18px}
+  .mnav .mnav-list a span{font-size:13px}
+  .mnav .mnav-list a i{width:30px;height:30px;font-size:14px}
+  .mnav-side{padding:20px}
+  .mnav-side .tel{font-size:26px}
+}

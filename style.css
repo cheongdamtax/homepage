@@ -738,3 +738,9 @@ body.menu-open .mnav nav a:nth-child(2){transition-delay:.03s}body.menu-open .mn
   .names.staff{grid-template-columns:repeat(3,1fr)}
   .nmc.s{padding:12px 14px}
 }
+
+/* v14: 구성원을 첫 화면 바로 아래로, 분야 태그 없음 */
+.nmc{padding:18px 18px}
+.names:not(.staff){grid-template-columns:repeat(7,1fr)}
+@media (max-width:1024px){.names:not(.staff){grid-template-columns:repeat(4,1fr)}}
+@media (max-width:760px){.names:not(.staff){grid-template-columns:repeat(3,1fr)}}

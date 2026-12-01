@@ -1,6 +1,30 @@
 {
  "posts": [
   {
+   "slug": "tax-audit-notice-checklist",
+   "title": "세무조사 사전통지를 받았다면, 20일 안에 할 일 체크리스트",
+   "desc": "세무조사 사전통지는 조사 시작 20일 전에 와요. 통지서에서 먼저 볼 4가지, 연기신청 사유, 날짜별 준비 순서를 한 번에 정리했어요.",
+   "date": "2026-12-01T13:02:00.000Z",
+   "cat": "세무조사",
+   "image": "images/tax-audit-notice-checklist.png"
+  },
+  {
+   "slug": "inheritance-vs-gift-tax-guide",
+   "title": "상속 vs 증여, 우리 가족은 어느 쪽이 유리할까? 2026 기준 한눈에 비교",
+   "desc": "세율은 같아도 계산 단위·공제·10년 합산이 달라요. 2026년 현행 상증세법 기준으로 상속세와 증여세 차이와 판단 기준을 정리했어요.",
+   "date": "2026-12-01T13:01:00.000Z",
+   "cat": "상속·증여",
+   "image": "images/inheritance-vs-gift-tax-guide.png"
+  },
+  {
+   "slug": "provisional-payment-guide",
+   "title": "대표 가지급금, 왜 결산 때마다 문제가 될까? 인정이자·상여처분 한 번에 정리",
+   "desc": "대표가 가져간 법인 자금이 가지급금으로 남으면 인정이자, 상여처분, 이자 비용 불인정, 대손 제한이 함께 따라와요. 결산 전에 확인할 점을 정리했어요.",
+   "date": "2026-12-01T13:00:00.000Z",
+   "cat": "법인 세무",
+   "image": "images/provisional-payment-guide.png"
+  },
+  {
    "slug": "2026-autumn-outing",
    "title": "청담의 가을 야유회, 성곽길을 걷고 한옥 카페에서 쉬어 간 하루",
    "desc": "청담 임직원 23명이 성곽길을 걷고 보물찾기, 한옥 카페 티타임, 점심과 게임까지 함께한 2026 가을 야유회 이야기예요.",

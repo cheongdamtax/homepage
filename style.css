@@ -405,3 +405,33 @@ footer{background:#0e1218}
   .hero-row{grid-template-columns:repeat(2,1fr);gap:12px;margin-top:24px}
   .pgrid,.pgrid.wide{grid-template-columns:repeat(2,1fr)}
 }
+
+/* ===== v5 세무사 띠 (첫 화면에서 전원 보이기) ===== */
+.hero-chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.hero-chips span{font-size:14px;font-weight:600;color:var(--ink);background:var(--bg);border-radius:999px;padding:7px 14px}
+.strip-head{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-top:44px}
+.strip-head p{font-size:18px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.strip-head b{font-weight:700;margin-right:4px}
+.strip-head .chip{font-size:13px;font-weight:600;color:var(--navy);background:var(--bg-blue);border-radius:999px;padding:4px 12px}
+.strip-head a{font-size:15px;font-weight:600;color:var(--ink)}
+.strip{overflow:hidden;margin-top:18px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent);mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent)}
+.strip-track{display:flex;gap:16px;width:max-content;animation:flow 60s linear infinite;padding-left:16px}
+.strip:hover .strip-track{animation-play-state:paused}
+.sc{width:200px;flex:none}
+.sc .ph{aspect-ratio:1/1.08;border-radius:26px 26px 26px 0;overflow:hidden;background:var(--photo)}
+.sc .ph img{width:100%;height:100%;object-fit:cover;object-position:center 18%}
+.sc .nm{font-size:16px;font-weight:700;margin-top:10px;letter-spacing:-0.02em}
+.sc .nm span{font-size:13px;font-weight:500;color:var(--muted)}
+.sc .cr{font-size:13px;color:var(--sub);margin-top:2px}
+@media (max-width:760px){.sc{width:150px}.strip-head{margin-top:28px}.strip-head p{font-size:16px}}
+@media (prefers-reduced-motion:reduce){.strip-track{animation:none}.strip{overflow-x:auto}}
+
+.hero{padding:28px 0 30px}
+.hero h1{font-size:52px;margin:6px 0 26px}
+.hero-ceo{width:300px;justify-self:end}
+.hero .wrap:not(.teamwrap){grid-template-columns:1fr 300px}
+.strip-head{margin-top:26px}
+.strip-head .muted{font-size:14px;color:var(--muted);font-weight:500}
+.sc{width:176px}
+@media (max-width:760px){.hero h1{font-size:34px}.hero-ceo{width:auto;justify-self:stretch;max-width:300px}.sc{width:146px}}
+@media (max-width:760px){.hero .wrap:not(.teamwrap){grid-template-columns:1fr}}

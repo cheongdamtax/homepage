@@ -1,0 +1,12 @@
+{
+ "posts": [
+  {
+   "slug": "company-introduction",
+   "title": "세무법인 청담택스매니지먼트를 소개합니다",
+   "desc": "국세청 실무를 거친 세무사들이 신고대리·기장부터 세무조사, 조세불복, 상속·가업승계, 대형 법인 자문까지 한 조직에서 맡는 세무법인이에요.",
+   "date": "2026-12-01T06:00:00.000Z",
+   "cat": "회사 소개",
+   "image": "images/company-introduction.png"
+  }
+ ]
+}

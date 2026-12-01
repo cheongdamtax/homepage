@@ -385,3 +385,23 @@ footer{background:#0e1218}
   .pgrid,.pgrid.wide{grid-template-columns:repeat(2,1fr);gap:14px}
   .hc .ph,.pc .ph{border-radius:22px 22px 22px 0}
 }
+
+/* ===== v4 대표 사진 조금 크게 + 밝은 배경 ===== */
+:root{--photo:#e9eef4}
+.hc .ph,.pc .ph,.gph,.pcard .av,.hero-ceo .ph{background:var(--photo)}
+.hero .wrap:not(.teamwrap){grid-template-columns:1fr 330px;align-items:end;gap:60px}
+.hero-ceo .ph{aspect-ratio:1/1.08;border-radius:36px 36px 36px 0;overflow:hidden}
+.hero-ceo .ph img{width:100%;height:100%;object-fit:cover;object-position:center 15%}
+.hero-ceo .cap{margin-top:10px;font-size:14px}
+.hero-row{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:36px}
+.hero-row .hc .ph{border-radius:30px 30px 30px 0}
+.pgrid{grid-template-columns:repeat(7,1fr);gap:16px}
+.pc .nm{font-size:16px}
+.pc .nm span{font-size:13px}
+@media (max-width:1024px){.pgrid{grid-template-columns:repeat(4,1fr)}}
+@media (max-width:760px){
+  .hero .wrap:not(.teamwrap){grid-template-columns:1fr;gap:30px}
+  .hero-ceo{max-width:300px}
+  .hero-row{grid-template-columns:repeat(2,1fr);gap:12px;margin-top:24px}
+  .pgrid,.pgrid.wide{grid-template-columns:repeat(2,1fr)}
+}

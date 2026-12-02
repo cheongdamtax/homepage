@@ -21,7 +21,7 @@
   [].forEach.call(targets, function (el) { io.observe(el); });
   [].forEach.call(document.querySelectorAll('[data-count]'), function (el) {
     var end = +el.getAttribute('data-count'), t0 = null;
-    var step = function (t) { if (!t0) t0 = t; var p = Math.min(1, (t - t0) / 1400); el.textContent = Math.round(end * (1 - Math.pow(1 - p, 3))); if (p < 1) requestAnimationFrame(step); };
+    var step = function (t) { if (!t0) t0 = t; var p = Math.min(1, (t - t0) / 1400); el.textContent = Math.round(end * (1 - Math.pow(1 - p, 3))).toLocaleString('ko-KR'); if (p < 1) requestAnimationFrame(step); };
     el.textContent = '0'; setTimeout(function () { requestAnimationFrame(step); }, 300);
   });
 })();

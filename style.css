@@ -820,3 +820,10 @@ body.menu-open .mnav .mnav-list a{transform:none;opacity:1}
 .bp-note{font-size:13.5px;color:var(--muted);line-height:1.65;margin-top:14px}
 .bp-body h3{font-size:19px;font-weight:700;margin:26px 0 8px;letter-spacing:-0.02em}
 .bp-sum li b{color:var(--navy)}
+
+/* v20: 협력 구조 강조 카드 */
+.coop .co.wide{grid-column:1/-1;background:radial-gradient(520px 260px at 100% 0,rgba(0,102,255,.45),transparent 65%),#0b1220;color:#fff;border:0}
+.coop .co.wide h3{color:#fff}
+.coop .co.wide p{color:#c9d1dc}
+.coop .co.wide .co-k{color:#8fb8ff}
+.coop .co.wide .co-s{color:#9fb3cc;border-color:rgba(255,255,255,.15)}

@@ -1,6 +1,22 @@
 {
  "posts": [
   {
+   "slug": "parents-apartment-burden-gift-vs-sale",
+   "title": "부모님 아파트를 자녀에게, 부담부증여 vs 매매 vs 그냥 증여 무엇이 다를까?",
+   "desc": "전세보증금을 함께 넘기는 부담부증여, 자녀가 사는 매매, 그냥 증여. 세 가지 방법의 증여세·양도세·취득세 차이와 판단 기준을 실제 사례와 계산 예시로 정리했어요.",
+   "date": "2026-12-03T09:05:00.000Z",
+   "cat": "상속·증여",
+   "image": "images/parents-apartment-burden-gift-vs-sale.png"
+  },
+  {
+   "slug": "redevelopment-original-member-capital-gains",
+   "title": "재개발·재건축 원조합원 아파트를 팔 때 양도세, 취득가액과 보유기간은 이렇게 봐요",
+   "desc": "원조합원이 받은 새 아파트는 원래 집이 바뀐 것으로 봐요. 관리처분계획인가일로 나누는 양도차익, 1985년 이전 취득 집의 취득가액, 다주택 중과 확인까지 실제 사례로 정리했어요.",
+   "date": "2026-12-03T09:00:00.000Z",
+   "cat": "양도세",
+   "image": "images/redevelopment-original-member-capital-gains.png"
+  },
+  {
    "slug": "2026-us-korea-tax-mou",
    "title": "청담, 아크넥서스와 한미 국제세무 업무협약을 맺었어요",
    "desc": "미국 이주·영주권을 준비하거나 한국과 미국 양쪽에 자산이 있는 고객을 위해, 두 나라 세금을 처음부터 함께 검토하는 협력 체계를 만들었어요.",

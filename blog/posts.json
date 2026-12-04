@@ -1,6 +1,22 @@
 {
  "posts": [
   {
+   "slug": "redevelopment-entitlement-transfer-timing",
+   "title": "재건축 입주권을 연말·연초에 팔았다면, 양도한 해는 언제일까? 잔금일과 귀속연도 정리",
+   "desc": "연말에 계약하고 해를 넘겨 잔금을 받았다면 양도한 해는 언제일까요? 조합원입주권 양도시기와 귀속연도가 바뀌면 달라지는 것, 바로잡는 방법을 정리했어요.",
+   "date": "2026-12-04T01:01:00.000Z",
+   "cat": "양도세",
+   "image": "images/redevelopment-entitlement-transfer-timing.png"
+  },
+  {
+   "slug": "inherited-property-sale-guide",
+   "title": "상속받은 땅·건물·아파트를 팔 때 양도세, 취득가액과 신고 기한은 이렇게 봐요",
+   "desc": "상속받은 부동산을 팔 때 취득가액은 부모님이 산 값이 아니라 상속개시일 평가액이에요. 6개월 안 매매, 보유기간, 수용 감면, 신고 순서를 사례로 정리했어요.",
+   "date": "2026-12-04T01:00:00.000Z",
+   "cat": "양도세",
+   "image": "images/inherited-property-sale-guide.png"
+  },
+  {
    "slug": "parents-apartment-burden-gift-vs-sale",
    "title": "부모님 아파트를 자녀에게, 부담부증여 vs 매매 vs 그냥 증여 무엇이 다를까?",
    "desc": "전세보증금을 함께 넘기는 부담부증여, 자녀가 사는 매매, 그냥 증여. 세 가지 방법의 증여세·양도세·취득세 차이와 판단 기준을 실제 사례와 계산 예시로 정리했어요.",

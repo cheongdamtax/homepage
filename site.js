@@ -25,3 +25,42 @@
     el.textContent = '0'; setTimeout(function () { requestAnimationFrame(step); }, 300);
   });
 })();
+
+// 구성원 이름을 누르면 내선번호 창 (2026-12-04)
+(function () {
+  var DIR = {"신세미":{"ext":"9607","tel":"02-2135-9607"},"황다빈":{"ext":"","tel":""},"이지용":{"ext":"3149","tel":"02-2135-3149"},"곽지안":{"ext":"3150","tel":"02-2135-3150"},"이지해":{"ext":"0956","tel":"070-7599-0956"},"김서윤":{"ext":"9609","tel":"02-2135-9609"},"이명현":{"ext":"3145","tel":"02-2135-3145"},"황지민":{"ext":"0958","tel":"070-7599-0958"},"이진원":{"ext":"3526","tel":"02-2138-3526"},"오수미":{"ext":"3527","tel":"02-2138-3527"},"유창한":{"ext":"9608","tel":"02-2135-9608"},"김재헌":{"ext":"3146","tel":"02-2135-3146"},"이애경":{"ext":"7923","tel":"02-2138-7923"},"이지나":{"ext":"3520","tel":"02-2138-3520"},"김윤지":{"ext":"4135","tel":"070-7599-4135"},"한정희":{"ext":"9602","tel":"02-2135-9602"},"김영재":{"ext":"3147","tel":"02-2135-3147"},"황윤찬":{"ext":"3148","tel":"02-2135-3148"},"이지예":{"ext":"3524","tel":"02-2138-3524"},"황상욱":{"ext":"0955","tel":"070-7599-0955"},"이가빈":{"ext":"3523","tel":"02-2138-3523"},"최희유":{"ext":"","tel":""},"김영국":{"ext":"0975","tel":"070-8664-0975"},"조지훈":{"ext":"","tel":""},"이영채":{"ext":"","tel":""},"조성권":{"ext":"","tel":""},"임재한":{"ext":"","tel":""},"황정길":{"ext":"3528","tel":"02-2138-3528"},"윤영섭":{"ext":"9610","tel":"02-2135-9610"},"유정연":{"ext":"","tel":""}};
+  var MAIN = '02-2138-7921';
+  var cards = document.querySelectorAll('#people .nmc, #people .pc');
+  if (!cards.length) return;
+  var box = document.createElement('div');
+  box.className = 'ext-pop'; box.setAttribute('role', 'dialog'); box.setAttribute('aria-modal', 'true');
+  box.innerHTML = '<div class="ext-card"><button class="ext-x" aria-label="닫기">&times;</button><p class="ext-r"></p><p class="ext-n"></p><div class="ext-body"></div></div>';
+  document.body.appendChild(box);
+  var close = function () { box.classList.remove('on'); };
+  box.addEventListener('click', function (e) { if (e.target === box || e.target.closest('.ext-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+  [].forEach.call(cards, function (c) {
+    var nEl = c.querySelector('.n, .nm'); if (!nEl) return;
+    var name = (nEl.childNodes[0] && nEl.childNodes[0].textContent || nEl.textContent).trim();
+    var rEl = c.querySelector('.r, .nm span'); var role = rEl ? rEl.textContent.trim() : '';
+    if (!name || name.indexOf('임직원') === 0) return;
+    c.classList.add('has-ext'); c.setAttribute('tabindex', '0'); c.setAttribute('role', 'button'); c.setAttribute('aria-label', name + ' 연락처 보기');
+    var open = function () {
+      var d = DIR[name] || {};
+      box.querySelector('.ext-n').textContent = name;
+      box.querySelector('.ext-r').textContent = role;
+      var html = '';
+      if (d.ext) {
+        html += '<div class="ext-row"><span>내선번호</span><b>' + d.ext + '</b></div>';
+        if (d.tel) html += '<a class="ext-row ext-tel" href="tel:' + d.tel.replace(/-/g, '') + '"><span>직통 전화</span><b>' + d.tel + '</b></a>';
+        html += '<p class="ext-tip">휴대폰에서는 직통 전화를 누르면 바로 연결돼요.</p>';
+      } else {
+        html += '<a class="ext-row ext-tel" href="tel:' + MAIN.replace(/-/g, '') + '"><span>대표번호</span><b>' + MAIN + '</b></a><p class="ext-tip">대표번호로 연락 주시면 연결해 드려요.</p>';
+      }
+      box.querySelector('.ext-body').innerHTML = html;
+      box.classList.add('on');
+    };
+    c.addEventListener('click', open);
+    c.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } });
+  });
+})();

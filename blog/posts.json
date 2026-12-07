@@ -1,6 +1,22 @@
 {
  "posts": [
   {
+   "slug": "unlisted-shares-inheritance-valuation",
+   "title": "상속재산에 비상장주식이 있다면, 주식 평가와 연부연납은 이렇게 준비해요",
+   "desc": "시장 가격이 없는 비상장주식은 순손익가치·순자산가치 계산식으로 평가해요. 부동산 비중·최대주주 할증에 따른 차이와 현금이 없을 때 연부연납까지 실제 사례로 정리했어요.",
+   "date": "2026-12-07T08:05:00.000Z",
+   "cat": "상속·증여",
+   "image": "images/unlisted-shares-inheritance-valuation.png"
+  },
+  {
+   "slug": "inheritance-tax-audit-preparation",
+   "title": "상속세 세무조사, 통지 오기 전에 준비할 것",
+   "desc": "상속세는 신고 뒤 세무서가 결정하는 세금이라 재산이 많으면 조사가 나와요. 사전증여 10년, 인출 2년 추정 기준, 부동산 감정평가까지 조사에서 보는 것과 준비 순서를 정리했어요.",
+   "date": "2026-12-07T08:00:00.000Z",
+   "cat": "세무조사",
+   "image": "images/inheritance-tax-audit-preparation.png"
+  },
+  {
    "slug": "expropriation-remaining-land-sale",
    "title": "공익사업으로 땅 일부가 수용되고 남은 땅, 팔 때 양도세는 어떻게 볼까?",
    "desc": "공익사업에 땅 일부가 수용된 뒤 남은 땅(잔여지)을 팔 때, 누구에게 파느냐에 따라 감면·비사업용 토지 판단이 달라져요. 잔여지 매수청구와 일반 매각을 비교해 정리했어요.",

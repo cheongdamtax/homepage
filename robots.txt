@@ -2,3 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://cheongdamtax.com/sitemap.xml
+
+#DaumWebMasterTool:519e3070d82955362695ec826d7a8d912f34ace57fa82ea8591ee84687963400:NL+/hHI9BCi+CkEzk7qTug==

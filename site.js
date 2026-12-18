@@ -1,3 +1,30 @@
+// 방문 통계(구글 애널리틱스 GA4, 2026-12-18 설치, 측정 ID G-0H88T8MHHJ): 모든 페이지(블로그 포함)가 이 파일을 불러오므로 여기 한 곳에서 넣는다.
+// 상담 신청서 제출(generate_lead), 전화(phone_click), 카카오톡(kakao_click), 네이버 톡톡(talktalk_click), 메일(email_click), 상담 버튼(consult_cta_click)을 이벤트로 남긴다. 이름·연락처 등 입력값은 보내지 않는다.
+(function () {
+  if (window.__cdGA) return; window.__cdGA = 1;
+  var ID = 'G-0H88T8MHHJ';
+  var s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + ID;
+  (document.head || document.documentElement).appendChild(s);
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
+  window.gtag('js', new Date()); window.gtag('config', ID);
+  function ev(name, p) { try { window.gtag('event', name, p || {}); } catch (e) {} }
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null; if (!a) return;
+    var h = a.getAttribute('href') || '';
+    var p = { link_url: h, link_text: (a.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 40), page_path: location.pathname };
+    if (/^tel:/i.test(h)) ev('phone_click', p);
+    else if (/pf\.kakao\.com/i.test(h)) ev('kakao_click', p);
+    else if (/talk\.naver\.com/i.test(h)) ev('talktalk_click', p);
+    else if (/^mailto:/i.test(h)) ev('email_click', p);
+    else if (/#consult/.test(h)) ev('consult_cta_click', p);
+  }, true);
+  document.addEventListener('submit', function (e) {
+    var f = e.target;
+    if (f && f.classList && f.classList.contains('cf')) { var t = document.getElementById('tp'); ev('generate_lead', { method: 'consult_form', page_path: location.pathname, form_topic: t ? t.value : '' }); }
+  }, true);
+})();
+
 // 청담 홈페이지 공통: 전체 메뉴, 스크롤 등장 효과, 숫자 올라가기, 첫 화면에서 하단 상담 바 숨김
 (function () {
   var b = document.body;
